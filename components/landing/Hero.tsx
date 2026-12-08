@@ -19,11 +19,9 @@ export function Hero() {
             <span className="block text-emerald-light">The halal way, done right.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink/75">
-            You have been told to choose between a mortgage full of interest and
-            renting forever. There is a third way. This community teaches
-            American Muslims how to structure owner financing correctly, so the
-            deal is halal and the paperwork holds up, led by an Imam who is
-            also a real estate investor.
+            "Allah has permitted trade and forbidden riba." (Al Baqarah 2:275)
+            So why does it feel like your only options are a bank mortgage or renting forever? 
+            This community shows American Muslims how to buy homes through owner financing that's clean before Allah and solid on paper. 
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link href="/signup" className="btn-primary">
@@ -53,7 +51,7 @@ export function Hero() {
               not ask them to compromise their Deen to get there.&rdquo;
             </blockquote>
             <figcaption className="mt-2 text-xs text-ink/60">
-              Imam Adil, founder
+              Adil Minhas, founder
             </figcaption>
           </figure>
         </div>

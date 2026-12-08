@@ -51,7 +51,7 @@ export function FreeOffers() {
 
           <div className="flex flex-col rounded-2xl border border-emerald/10 bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-lift p-6">
             <h3 className="font-bold text-emerald">
-              Free 30 minute consultation
+              Free 15 minute consultation
             </h3>
             <p className="mt-2 flex-1 text-sm text-ink/70">
               Bring your questions or a specific deal and talk it through

@@ -23,7 +23,7 @@ export function TrustStrip() {
         {PLACEHOLDER_QUOTES.map((item) => (
           <blockquote
             key={item.attribution}
-            className="rounded-xl border border-emerald/10 bg-white/60 p-6"
+            className="rounded-2xl border border-emerald/10 bg-white shadow-soft p-6"
           >
             <p className="text-ink/80">&ldquo;{item.quote}&rdquo;</p>
             <footer className="mt-3 text-sm text-ink/50">{item.attribution}</footer>

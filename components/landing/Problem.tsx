@@ -1,8 +1,8 @@
 export function Problem() {
   return (
-    <section className="bg-white/50 py-16">
+    <section className="bg-white py-16">
       <div className="container-page max-w-3xl text-center">
-        <h2 className="font-serif text-3xl font-semibold text-emerald">
+        <h2 className="font-serif text-3xl font-bold text-emerald">
           A conventional mortgage means interest. Many Muslim families feel
           stuck between riba and renting forever.
         </h2>

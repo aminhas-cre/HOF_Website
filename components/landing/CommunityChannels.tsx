@@ -38,7 +38,7 @@ export function CommunityChannels() {
             return (
               <div
                 key={channel.key}
-                className="rounded-xl border border-sand/20 bg-emerald p-6 text-sand"
+                className="rounded-2xl border border-sand/20 bg-emerald p-6 text-sand"
               >
                 <h3 className="font-semibold">{channel.name}</h3>
                 <p className="mt-2 text-sm text-sand/70">{channel.body}</p>

@@ -8,26 +8,33 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        // Brand tokens keep their original names so existing classes work;
+        // the values are the modern teal + amber palette.
         emerald: {
-          DEFAULT: "#0f4a3c",
-          dark: "#0a3329",
-          light: "#1c6b57",
+          DEFAULT: "#0a5d4a",
+          dark: "#053a2e",
+          light: "#12806a",
         },
         sand: {
-          DEFAULT: "#f6f1e7",
-          dark: "#ece3d1",
+          DEFAULT: "#f6faf8",
+          dark: "#e6efeb",
         },
         gold: {
-          DEFAULT: "#b8925a",
-          light: "#d6b78a",
-          // Darker variant for text on light backgrounds. #b8925a only hits
-          // 2.56:1 on the sand background, well under WCAG AA; this hits 5.6:1.
-          ink: "#7a5a30",
+          DEFAULT: "#f2a93b",
+          light: "#f9d18d",
+          // Darker amber for text on light backgrounds (AA contrast).
+          ink: "#8a5600",
         },
-        ink: "#1c2420",
+        ink: "#0f1c18",
+      },
+      boxShadow: {
+        soft: "0 10px 30px -12px rgba(5, 58, 46, 0.18)",
+        lift: "0 24px 48px -20px rgba(5, 58, 46, 0.30)",
       },
       fontFamily: {
-        serif: ["var(--font-heading)", "Georgia", "Cambria", "serif"],
+        // "serif" is kept as the heading-font alias used across components;
+        // it now maps to a modern geometric sans.
+        serif: ["var(--font-heading)", "-apple-system", "Helvetica", "Arial", "sans-serif"],
         sans: ["var(--font-body)", "-apple-system", "Helvetica", "Arial", "sans-serif"],
       },
     },

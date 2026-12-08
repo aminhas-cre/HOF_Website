@@ -4,11 +4,11 @@ export function AboutFounder() {
       <div className="mx-auto flex max-w-3xl flex-col items-center gap-6 text-center">
         <div
           aria-hidden="true"
-          className="flex h-28 w-28 items-center justify-center rounded-full border-2 border-dashed border-gold/50 bg-white/50 text-xs text-ink/40"
+          className="flex h-28 w-28 items-center justify-center rounded-full border-2 border-dashed border-gold/50 bg-white text-xs text-ink/40"
         >
           Photo placeholder
         </div>
-        <h2 className="font-serif text-2xl font-semibold text-emerald">
+        <h2 className="font-serif text-2xl font-bold text-emerald">
           Led by an Imam, built by an investor
         </h2>
         <p className="text-ink/70">

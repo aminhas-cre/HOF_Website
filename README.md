@@ -94,3 +94,11 @@ to CSV.
 - `supabase/migrations/0001_leads.sql` — the `leads` table schema.
 - `app/privacy`, `app/terms`, `app/disclaimer` — legal stub pages with
   placeholder text marked for Adil's review.
+
+## Image credits
+
+Free-to-use stock photos in `public/images/`:
+
+- `hero-home.jpg`: Unsplash, "A large, two-story house with a covered porch" (https://unsplash.com/photos/3gXWURwT1U4)
+- `keys.jpg`: Unsplash, "Holding house keys in front of the entrance" (https://unsplash.com/photos/bqUZEAeWuok)
+- `family-home.jpg`: Pexels, father and son in a living room decorated for Eid (https://www.pexels.com/photo/9127722/)

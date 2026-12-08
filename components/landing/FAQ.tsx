@@ -39,15 +39,15 @@ const FAQS = [
 
 export function FAQ() {
   return (
-    <section className="bg-white/50 py-16">
+    <section className="bg-white py-16">
       <div className="container-page max-w-3xl">
-        <h2 className="text-center font-serif text-3xl font-semibold text-emerald">
+        <h2 className="text-center font-serif text-3xl font-bold text-emerald">
           Frequently asked questions
         </h2>
         <dl className="mt-10 space-y-6">
           {FAQS.map((item) => (
             <div key={item.q} className="border-b border-emerald/10 pb-6">
-              <dt className="font-semibold text-emerald">{item.q}</dt>
+              <dt className="font-bold text-emerald">{item.q}</dt>
               <dd className="mt-2 text-ink/70">{item.a}</dd>
             </div>
           ))}

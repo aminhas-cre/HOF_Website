@@ -20,14 +20,14 @@ const steps = [
 export function HowItWorks() {
   return (
     <section id="how-it-works" className="container-page py-16">
-      <h2 className="text-center font-serif text-3xl font-semibold text-emerald">
+      <h2 className="text-center font-serif text-3xl font-bold text-emerald">
         How it works
       </h2>
       <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
         {steps.map((step, i) => (
-          <div key={step.title} className="rounded-xl border border-emerald/10 bg-white/60 p-6">
+          <div key={step.title} className="rounded-2xl border border-emerald/10 bg-white shadow-soft p-6">
             <span className="font-serif text-2xl font-semibold text-gold-ink">{i + 1}</span>
-            <h3 className="mt-3 font-semibold text-emerald">{step.title}</h3>
+            <h3 className="mt-3 font-bold text-emerald">{step.title}</h3>
             <p className="mt-2 text-sm text-ink/70">{step.body}</p>
           </div>
         ))}

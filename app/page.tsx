@@ -1,6 +1,7 @@
 import { Header } from "@/components/landing/Header";
 import { Hero } from "@/components/landing/Hero";
 import { Problem } from "@/components/landing/Problem";
+import { HomeGallery } from "@/components/landing/HomeGallery";
 import { HowItWorks } from "@/components/landing/HowItWorks";
 import { FreeOffers } from "@/components/landing/FreeOffers";
 import { CommunityChannels } from "@/components/landing/CommunityChannels";
@@ -16,6 +17,7 @@ export default function HomePage() {
       <main>
         <Hero />
         <Problem />
+        <HomeGallery />
         <HowItWorks />
         <FreeOffers />
         <CommunityChannels />

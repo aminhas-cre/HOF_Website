@@ -3,17 +3,17 @@ import { FREE_OFFERS } from "@/lib/constants";
 
 export function FreeOffers() {
   return (
-    <section className="bg-white/50 py-16">
+    <section className="bg-white py-16">
       <div className="container-page">
-        <h2 className="text-center font-serif text-3xl font-semibold text-emerald">
+        <h2 className="text-center font-serif text-3xl font-bold text-emerald">
           Start with these, free
         </h2>
         <p className="mx-auto mt-3 max-w-xl text-center text-ink/70">
           No cost, no catch. Pick whichever helps you take the next step.
         </p>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="flex flex-col rounded-xl border border-emerald/10 bg-white/80 p-6">
-            <h3 className="font-semibold text-emerald">
+          <div className="flex flex-col rounded-2xl border border-emerald/10 bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-lift p-6">
+            <h3 className="font-bold text-emerald">
               Owner Financing 101
             </h3>
             <p className="mt-2 flex-1 text-sm text-ink/70">
@@ -25,8 +25,8 @@ export function FreeOffers() {
             </Link>
           </div>
 
-          <div className="flex flex-col rounded-xl border border-emerald/10 bg-white/80 p-6">
-            <h3 className="font-semibold text-emerald">
+          <div className="flex flex-col rounded-2xl border border-emerald/10 bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-lift p-6">
+            <h3 className="font-bold text-emerald">
               Free materials &amp; resources
             </h3>
             <p className="mt-2 flex-1 text-sm text-ink/70">
@@ -49,8 +49,8 @@ export function FreeOffers() {
             )}
           </div>
 
-          <div className="flex flex-col rounded-xl border border-emerald/10 bg-white/80 p-6">
-            <h3 className="font-semibold text-emerald">
+          <div className="flex flex-col rounded-2xl border border-emerald/10 bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-lift p-6">
+            <h3 className="font-bold text-emerald">
               Free 15 minute consultation
             </h3>
             <p className="mt-2 flex-1 text-sm text-ink/70">
@@ -73,8 +73,8 @@ export function FreeOffers() {
             )}
           </div>
 
-          <div className="flex flex-col rounded-xl border border-emerald/10 bg-white/80 p-6">
-            <h3 className="font-semibold text-emerald">
+          <div className="flex flex-col rounded-2xl border border-emerald/10 bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-lift p-6">
+            <h3 className="font-bold text-emerald">
               Mortgage vs. halal financing calculator
             </h3>
             <p className="mt-2 flex-1 text-sm text-ink/70">
